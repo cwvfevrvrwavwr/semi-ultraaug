@@ -1,2 +1,2 @@
 # semi-SFAug
-Thyroid nodules semi segmentation
+Semi segmentation of Thyroid nodules. The code will be released soon.
